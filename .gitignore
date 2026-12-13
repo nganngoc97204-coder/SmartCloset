@@ -1,0 +1,53 @@
+# Android Studio
+*.iml
+.idea/
+.gradle/
+.kotlin/
+
+# Local configuration
+local.properties
+
+# Build outputs
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+keystore.properties
+key.properties
+
+# Secrets and API keys
+.env
+.env.*
+!.env.example
+secrets.properties
+apikey.properties
+api_keys.properties
+google-services.json
+
+# Local database files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.hprof

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_soft_white">
+
+    <ScrollView
+        android:id="@+id/scrollHome"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="20dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavHome"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0.18"
+                android:text="TỦ ĐỒ THÔNG MINH  /  PHONG CÁCH CỦA BẠN"
+                android:textColor="@color/champagne"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:fontFamily="serif"
+                android:text="Xin chào, Ngân"
+                android:textColor="@color/text_dark"
+                android:textSize="29sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Một chút tinh tế cho mỗi ngày của bạn."
+                android:textColor="@color/text_muted"
+                android:textSize="13sp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                app:cardBackgroundColor="@color/card_white"
+                app:cardCornerRadius="24dp"
+                app:cardElevation="2dp"
+                app:strokeColor="@color/blush_border"
+                app:strokeWidth="0.6dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/imgHomeHero"
+                        android:layout_width="match_parent"
+                        android:layout_height="190dp"
+                        android:contentDescription="Bộ sưu tập thời trang Tủ Đồ Thông Minh"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/wardrobe_editorial" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:letterSpacing="0.14"
+                            android:text="ĐIỂM NHẤN  /  01"
+                            android:textColor="@color/champagne"
+                            android:textSize="10sp" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="serif"
+                            android:text="Mặc đẹp, theo cách của bạn."
+                            android:textColor="@color/text_dark"
+                            android:textSize="22sp" />
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="Lưu giữ những món đồ yêu thích và tạo nên dấu ấn riêng."
+                            android:textColor="@color/text_muted"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMonthlyDeclutterBanner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:visibility="gone"
+                app:cardBackgroundColor="@color/blush_light"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="10dp"
+                    android:padding="15dp"
+                    android:text="✦  Đã đến lúc làm mới tủ đồ của bạn. Chạm để xem gợi ý sắp xếp."
+                    android:textColor="@color/text_dark"
+                    android:textSize="13sp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:fontFamily="serif"
+                android:text="Tủ đồ của bạn"
+                android:textColor="@color/text_dark"
+                android:textSize="21sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="78dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    app:cardBackgroundColor="@color/card_white"
+                    app:cardCornerRadius="18dp"
+                    app:strokeColor="@color/blush_border"
+                    app:strokeWidth="0.7dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                        <TextView android:id="@+id/tvClosetCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/text_dark" android:textSize="23sp" android:fontFamily="serif" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MÓN ĐỒ" android:textColor="@color/text_muted" android:textSize="9sp" android:letterSpacing="0.12" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="78dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    app:cardBackgroundColor="@color/card_white"
+                    app:cardCornerRadius="18dp"
+                    app:strokeColor="@color/blush_border"
+                    app:strokeWidth="0.7dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
+                        <TextView android:id="@+id/tvOutfitCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/text_dark" android:textSize="23sp" android:fontFamily="serif" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BỘ PHỐI ĐÃ LƯU" android:textColor="@color/text_muted" android:textSize="9sp" android:letterSpacing="0.12" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenCloset"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:text="Khám phá tủ đồ của tôi"
+                android:textColor="@color/card_white"
+                android:textSize="14sp"
+                app:backgroundTint="@color/blush_primary"
+                app:cornerRadius="16dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnCatTops" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="Áo" android:textColor="@color/text_dark" app:cornerRadius="14dp" app:strokeColor="@color/blush_border" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnCatBottoms" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:text="Quần / Váy" android:textColor="@color/text_dark" app:cornerRadius="14dp" app:strokeColor="@color/blush_border" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnCatShoes" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="42dp" android:layout_marginStart="4dp" android:layout_weight="1" android:text="Giày" android:textColor="@color/text_dark" app:cornerRadius="14dp" app:strokeColor="@color/blush_border" />
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tiện ích hằng ngày" android:textSize="21sp" android:fontFamily="serif" android:textColor="@color/text_dark" android:layout_marginTop="18dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quickAdd" android:layout_width="match_parent" android:layout_height="52dp" android:text="+ Thêm món đồ" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quickBuild" android:layout_width="match_parent" android:layout_height="52dp" android:text="Tạo bộ phối" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quickLaundry" android:layout_width="match_parent" android:layout_height="52dp" android:text="Giặt đồ" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quickTravel" android:layout_width="match_parent" android:layout_height="52dp" android:text="Phối đồ du lịch" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/quickDeclutter" android:layout_width="match_parent" android:layout_height="52dp" android:text="Sắp xếp tủ đồ" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:fontFamily="serif" android:text="Cảm hứng phối đồ" android:textColor="@color/text_dark" android:textSize="21sp" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" app:cardBackgroundColor="@color/surface_warm" app:cardCornerRadius="20dp" app:cardElevation="0dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GÓC PHONG CÁCH" android:textColor="@color/champagne" android:textSize="10sp" android:letterSpacing="0.15" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Tìm cảm hứng phối đồ phù hợp với tủ quần áo và phong cách riêng của bạn." android:textColor="@color/text_dark" android:textSize="14sp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/tvSeeAllSuggestions" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginTop="8dp" android:text="Mở Trợ lý phong cách  →" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnViewDetail" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="44dp" android:layout_marginEnd="5dp" android:layout_weight="1" android:text="Nhật ký mặc" android:textColor="@color/text_dark" app:cornerRadius="14dp" app:strokeColor="@color/blush_border" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnOpenCalendarHome" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="44dp" android:layout_marginStart="5dp" android:layout_weight="1" android:text="Lịch mặc đồ" android:textColor="@color/text_dark" app:cornerRadius="14dp" app:strokeColor="@color/blush_border" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottomNavHome"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:background="@color/card_white"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <com.google.android.material.button.MaterialButton android:id="@+id/navOutfits" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="Bộ phối" android:textColor="@color/text_dark" android:textSize="11sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/navCalendar" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="Lịch" android:textColor="@color/text_dark" android:textSize="11sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/navAI" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="Tư vấn" android:textColor="@color/text_dark" android:textSize="11sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/navSettings" style="@style/Widget.Material3.Button.TextButton" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:text="Tài khoản" android:textColor="@color/text_dark" android:textSize="11sp" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

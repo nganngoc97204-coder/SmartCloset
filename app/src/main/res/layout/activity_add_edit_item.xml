@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_soft_white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="22dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="30dp">
+
+        <ImageButton
+            android:id="@+id/btnBackAddEdit"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Quay lại"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/text_dark" />
+
+        <TextView
+            android:id="@+id/tvAddEditTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="serif"
+            android:text="Thêm món đồ mới"
+            android:textColor="@color/text_dark"
+            android:textSize="28sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Lưu lại những món đồ tạo nên phong cách của bạn."
+            android:textColor="@color/text_muted"
+            android:textSize="13sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="210dp"
+            android:layout_marginTop="18dp"
+            app:cardBackgroundColor="@color/surface_warm"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="0dp">
+            <ImageView
+                android:id="@+id/imgItemPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Ảnh món đồ"
+                android:padding="24dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_clothing_placeholder" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChoosePhoto"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginEnd="5dp"
+                android:layout_weight="1"
+                android:text="Chọn ảnh từ thư viện"
+                android:textColor="@color/card_white"
+                app:backgroundTint="@color/blush_primary"
+                app:cornerRadius="14dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRemovePhoto"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:text="Bỏ ảnh"
+                android:textColor="@color/text_dark"
+                app:cornerRadius="14dp"
+                app:strokeColor="@color/blush_border" />
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:hint="Tên món đồ" app:boxBackgroundColor="@color/card_white" app:boxBackgroundMode="outline"
+            app:boxCornerRadiusBottomEnd="14dp" app:boxCornerRadiusBottomStart="14dp" app:boxCornerRadiusTopEnd="14dp" app:boxCornerRadiusTopStart="14dp" app:boxStrokeColor="@color/champagne">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etItemName" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" android:textColor="@color/text_dark" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:hint="Danh mục (Áo / Quần / Váy / Giày / Túi)" app:boxBackgroundColor="@color/card_white" app:boxBackgroundMode="outline"
+            app:boxCornerRadiusBottomEnd="14dp" app:boxCornerRadiusBottomStart="14dp" app:boxCornerRadiusTopEnd="14dp" app:boxCornerRadiusTopStart="14dp" app:boxStrokeColor="@color/champagne">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etItemCategory" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" android:textColor="@color/text_dark" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:hint="Màu sắc" app:boxBackgroundColor="@color/card_white" app:boxBackgroundMode="outline"
+            app:boxCornerRadiusBottomEnd="14dp" app:boxCornerRadiusBottomStart="14dp" app:boxCornerRadiusTopEnd="14dp" app:boxCornerRadiusTopStart="14dp" app:boxStrokeColor="@color/champagne">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etItemColor" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" android:textColor="@color/text_dark" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:hint="Mùa &amp; phong cách (VD: Xuân/Hè • Thanh lịch)" app:boxBackgroundColor="@color/card_white" app:boxBackgroundMode="outline"
+            app:boxCornerRadiusBottomEnd="14dp" app:boxCornerRadiusBottomStart="14dp" app:boxCornerRadiusTopEnd="14dp" app:boxCornerRadiusTopStart="14dp" app:boxStrokeColor="@color/champagne">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etItemStyle" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" android:textColor="@color/text_dark" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveItem"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="22dp"
+            android:text="Lưu vào tủ đồ"
+            android:textColor="@color/card_white"
+            android:textStyle="bold"
+            app:backgroundTint="@color/blush_primary"
+            app:cornerRadius="16dp" />
+    </LinearLayout>
+</ScrollView>

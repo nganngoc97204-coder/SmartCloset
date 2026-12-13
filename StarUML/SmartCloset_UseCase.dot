@@ -1,0 +1,16 @@
+digraph UC { graph [rankdir=LR,bgcolor="#FBF9F6",pad="0.3",nodesep="0.3",ranksep="0.6",fontname="Arial",label="SƠ ĐỒ CA SỬ DỤNG – TỦ ĐỒ THÔNG MINH",labelloc=t,fontsize=20,fontcolor="#342C2A"]; node [fontname="Arial",fontsize=10,color="#C98F9A",fontcolor="#342C2A",style=filled,fillcolor=white]; edge [fontname="Arial",fontsize=9,color="#887A73"]; Khach [shape=box,label="TÁC NHÂN\nKhách"]; NguoiDung [shape=box,label="TÁC NHÂN\nNgười dùng"]; ThuVien [shape=box,label="TÁC NHÂN\nThư viện ảnh"]; subgraph cluster_app { label="Ứng dụng Tủ Đồ Thông Minh"; color="#C8AD87"; style=rounded;U0 [shape=ellipse,label="Đăng ký tài khoản"];
+U1 [shape=ellipse,label="Đăng nhập"];
+U2 [shape=ellipse,label="Đặt lại mật khẩu"];
+U3 [shape=ellipse,label="Xem trang chủ"];
+U4 [shape=ellipse,label="Quản lý tủ quần áo"];
+U5 [shape=ellipse,label="Tìm kiếm và lọc món đồ"];
+U6 [shape=ellipse,label="Thêm, sửa, xóa món đồ"];
+U7 [shape=ellipse,label="Chọn ảnh trang phục"];
+U8 [shape=ellipse,label="Đánh dấu yêu thích và tình trạng giặt"];
+U9 [shape=ellipse,label="Tạo và quản lý bộ phối"];
+U10 [shape=ellipse,label="Lập lịch mặc"];
+U11 [shape=ellipse,label="Xem lịch sử mặc"];
+U12 [shape=ellipse,label="Nhận gợi ý phong cách"];
+U13 [shape=ellipse,label="Nhận gợi ý trang phục du lịch"];
+U14 [shape=ellipse,label="Đăng xuất"];
+} Khach->U0; Khach->U1; Khach->U2; NguoiDung->U3; NguoiDung->U4; NguoiDung->U5; NguoiDung->U6; NguoiDung->U7; NguoiDung->U8; NguoiDung->U9; NguoiDung->U10; NguoiDung->U11; NguoiDung->U12; NguoiDung->U13; NguoiDung->U14; ThuVien->U7; U4->U6 [style=dashed,label="bao gồm"]; U6->U7 [style=dashed,label="có thể mở rộng"]; }

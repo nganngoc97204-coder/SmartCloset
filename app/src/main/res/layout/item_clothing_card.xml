@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardItemThumb"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/card_white"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="1dp"
+    app:strokeColor="@color/blush_border"
+    app:strokeWidth="0.7dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="150dp" android:background="@color/surface_warm">
+            <ImageView
+                android:id="@+id/imgItemPhotoCard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Ảnh trang phục"
+                android:padding="10dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_clothing_placeholder" />
+            <TextView
+                android:id="@+id/tvItemPreviewText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|start"
+                android:layout_margin="9dp"
+                android:background="@drawable/bg_soft_accent"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:text="ÁO"
+                android:textColor="@color/text_dark"
+                android:textSize="9sp"
+                android:letterSpacing="0.12" />
+        </FrameLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="12dp" android:paddingTop="10dp" android:paddingBottom="13dp">
+            <TextView android:id="@+id/tvItemName" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:text="Áo sơ mi lụa" android:textColor="@color/text_dark" android:textSize="14sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvItemMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:maxLines="1" android:ellipsize="end" android:text="Trắng kem • Thanh lịch" android:textColor="@color/text_muted" android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

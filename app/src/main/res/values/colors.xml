@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_soft_white">#FFFCFB</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="blush_primary">#A65D70</color>
+    <color name="blush_light">#F3DDE1</color>
+    <color name="blush_border">#E8DEDA</color>
+    <color name="text_dark">#342C2A</color>
+    <color name="text_muted">#75645F</color>
+    <color name="champagne">#C8AD87</color>
+    <color name="surface_warm">#F5F0EB</color>
+    <color name="success_soft">#E7EFE8</color>
+</resources>
