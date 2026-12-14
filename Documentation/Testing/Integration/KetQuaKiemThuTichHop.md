@@ -9,7 +9,7 @@
 - Thành viên nhóm: Ngân, Thảo, Huy
 - Nhánh mã nguồn kiểm thử: main
 - Nhánh lưu tài liệu: feature/integration-testing
-- Commit kiểm thử: ce1c405
+- Commit nền kiểm thử: ce1c405; commit tích hợp: 7d34aba; commit main tại bản rà soát: 56ededa
 
 ## 2. Mục tiêu kiểm thử
 
@@ -156,7 +156,8 @@ Hạn chế:
 | 9 | Lịch sử mặc và thống kê | 2 |
 | 10 | Duy trì dữ liệu sau khi khởi động lại | 2 |
 | 11 | Kiểm thử hồi quy và biên dịch sau sửa lỗi | 2 |
-| | **Tổng cộng** | **18** |
+| 12 | Kiểm thử cơ sở dữ liệu | 4 |
+| | **Tổng cộng** | **22** |
 
 Toàn bộ ảnh minh chứng được lưu tại:
 
@@ -224,42 +225,28 @@ Thay đổi này giúp giữ nguyên trạng thái giặt của món đồ khi c
 
 ### 13.4. Hình ảnh minh chứng
 
-![Kiểm thử hồi quy trạng thái giặt](Screenshots/17_KiemThuHoiQuy_TrangThaiGiat.png)
+![Kiểm thử hồi quy trạng thái giặt](Screenshots/KiemThuHoiQuy_TrangThaiGiat.png)
 
-![Biên dịch thành công sau sửa lỗi](Screenshots/18_BuildSauSuaLoi.png)
+![Biên dịch thành công sau sửa lỗi](Screenshots/BuildSauSuaLoi.png)
 
 ### 13.5. Kết luận
 
 Lỗi mất trạng thái giặt đồ khi chỉnh sửa thông tin món đồ đã được khắc phục trong trường hợp kiểm thử IT-REG-01. Ứng dụng biên dịch thành công sau khi sửa đổi mã nguồn.
 
-## 14. Kiem thu co so du lieu
+## 14. Kiểm thử cơ sở dữ liệu
 
-### 14.1. Kiem thu SQLite
+- SQLite: nhóm ghi nhận tạo đủ 6 bảng, integrity_check: ok, foreign_key_check không có vi phạm; 4/4 trạng thái hợp lệ và 4/4 trường hợp không hợp lệ đạt.
+- SQL Server: nhóm ghi nhận tạo đủ 6 bảng, 1 tài khoản, 6 món đồ, 1 bộ phối mẫu; 4/4 trạng thái hợp lệ và 4/4 trường hợp không hợp lệ đạt.
 
-- Thuc thi tap lenh SQL thanh cong.
-- Tao day du 6 bang.
-- PRAGMA integrity_check: ok.
-- PRAGMA foreign_key_check: khong co vi pham.
-- Kiem thu 4 trang thai hop le: 4/4 PASS.
-- Kiem thu 4 truong hop khong hop le: 4/4 PASS.
-
-### 14.2. Kiem thu SQL Server
-
-- Tao co so du lieu kiem thu doc lap thanh cong.
-- Tao day du 6 bang.
-- Khoi tao 1 tai khoan, 6 mon do va 1 bo phoi mau.
-- Kiem thu 4 trang thai hop le: 4/4 PASS.
-- Kiem thu 4 truong hop khong hop le: 4/4 PASS.
-
-### 14.3. Tong hop ket qua
-
-| Nen tang | Tong | PASS | FAIL |
+| Nền tảng | Tổng | PASS | FAIL |
 |---|---:|---:|---:|
 | SQLite | 8 | 8 | 0 |
 | SQL Server | 8 | 8 | 0 |
-| Tong cong | 16 | 16 | 0 |
+| Tổng | 16 | 16 | 0 |
 
-Ty le dat cua cac ca kiem thu trang thai giat: 100%.
+Tỷ lệ đạt 100% chỉ áp dụng cho 16 ca kiểm thử trạng thái giặt được nhóm ghi nhận. Hai script độc lập với Room trên Android.
 
-Hai tap lenh SQL la mo hinh trien khai doc lap.
-Ung dung Android su dung Room/SQLite de luu tru cuc bo.
+![SQLite](Screenshots/DB_01_SQLite_Test.png)
+![Tạo SQL Server](Screenshots/DB_02_SQLServer_Create.png)
+![Schema SQL Server](Screenshots/DB_03_SQLServer_Schema.png)
+![Kiểm thử SQL Server](Screenshots/DB_04_SQLServer_Test.png)

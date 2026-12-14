@@ -12,17 +12,12 @@ Mở tệp `Database/SmartCloset_Room_SQLite.sql` bằng DB Browser for SQLite h
 
 **Lưu ý:** Hai tập lệnh SQL là mô hình triển khai độc lập để thực hành và nộp bài. Ứng dụng Android lưu dữ liệu trực tiếp bằng Room/SQLite với tên bảng nội bộ được khai báo trong mã nguồn.
 
-## Kiem thu co so du lieu
+## Kiểm thử và lưu ý
 
-Hai tap lenh SQL da duoc kiem thu tren co so du lieu moi.
+- SQL Server: script tạo bảng không có điều kiện IF NOT EXISTS; chỉ chạy toàn bộ trên cơ sở dữ liệu mới. Nếu đã có `TuDoThongMinh`, không xóa dữ liệu đang sử dụng; đổi cả tên trong CREATE DATABASE và USE sang tên kiểm thử mới trong bản sao script.
+- SQLite: mở cơ sở dữ liệu trống, chạy script, kiểm tra `PRAGMA integrity_check;` và `PRAGMA foreign_key_check;`.
+- Kết quả nhóm ghi nhận: SQLite 8/8, SQL Server 8/8 ca trạng thái giặt; tổng 16/16. Đây không phải số ca kiểm thử toàn ứng dụng.
+- SQL Server dùng NO ACTION cho ba khóa ngoại: ChiTietBoPhoi → MonDo, LichMac → NguoiDung, LichSuMac → NguoiDung.
+- Dữ liệu mẫu SQL không tự xuất hiện trong ứng dụng Android. Đăng ký tài khoản trực tiếp trong ứng dụng để trải nghiệm.
 
-- SQLite: 8/8 PASS.
-- SQL Server: 8/8 PASS.
-- Tong cong: 16/16 PASS.
-
-SQL Server su dung ON DELETE NO ACTION cho khoa ngoai
-truc tiep tu LichMac va LichSuMac den NguoiDung
-de tranh nhieu duong dan xoa day chuyen.
-
-Nen su dung co so du lieu kiem thu rieng khi chay lai
-tap lenh, tranh anh huong den du lieu dang su dung.
+Xem [từ điển dữ liệu](ERD_DATA_DICTIONARY.md) và [kết quả kiểm thử](Testing/Integration/KetQuaKiemThuTichHop.md).
