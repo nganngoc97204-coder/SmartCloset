@@ -13,7 +13,7 @@ class TravelOutfitActivity: PremiumScreen() {
  val dao=SmartClosetDatabase.getDatabase(this).smartClosetDao(); val email=SessionManager(this).currentEmail().orEmpty(); val prefs=getSharedPreferences("travel_"+email,0)
  val place=EditText(this).apply { hint="Điểm đến"; setText(prefs.getString("place","")) }; content.addView(place)
  val days=EditText(this).apply { hint="Số ngày (1–14)"; inputType=2; setText(prefs.getInt("days",3).toString()) }; content.addView(days)
- val result=LinearLayout(this).apply { orientation=1 }; val weather=label("")
+ val result=LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }; val weather=label("")
  action("Lập kế hoạch / cập nhật thời tiết") { val destination=place.text.toString().trim(); val count=days.text.toString().toIntOrNull(); if(destination.isBlank() || count==null || count !in 1..14) { place.error="Nhập điểm đến và số ngày hợp lệ"; return@action }
  prefs.edit().putString("place",destination).putInt("days",count).apply(); result.removeAllViews(); weather.text="Đang lấy thời tiết…"
  lifecycleScope.launch { val temp=withContext(Dispatchers.IO) { runCatching { fun fetch(url:String):JSONObject { val c=URL(url).openConnection(); c.connectTimeout=8000; c.readTimeout=8000; return JSONObject(c.getInputStream().bufferedReader().use { it.readText() }) }; val geo=fetch("https://geocoding-api.open-meteo.com/v1/search?count=1&name="+URLEncoder.encode(destination,"UTF-8")).getJSONArray("results").getJSONObject(0); fetch("https://api.open-meteo.com/v1/forecast?latitude="+geo.getDouble("latitude")+"&longitude="+geo.getDouble("longitude")+"&current=temperature_2m").getJSONObject("current").getDouble("temperature_2m") }.getOrNull() }

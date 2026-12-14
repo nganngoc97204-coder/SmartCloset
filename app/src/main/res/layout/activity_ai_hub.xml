@@ -108,6 +108,7 @@
 
         <EditText
             android:id="@+id/etAiPrompt"
+            android:importantForAutofill="no"
             android:layout_width="0dp"
             android:layout_height="46dp"
             android:layout_marginEnd="10dp"

@@ -89,7 +89,7 @@
                     android:paddingVertical="6dp"
                     android:text="ÁO"
                     android:textColor="@color/text_dark"
-                    android:textSize="10sp" />
+                    android:textSize="11sp" />
             </FrameLayout>
         </com.google.android.material.card.MaterialCardView>
 

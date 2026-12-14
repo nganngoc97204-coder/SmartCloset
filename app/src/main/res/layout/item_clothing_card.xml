@@ -34,7 +34,7 @@
                 android:paddingVertical="4dp"
                 android:text="ÁO"
                 android:textColor="@color/text_dark"
-                android:textSize="9sp"
+                android:textSize="11sp"
                 android:letterSpacing="0.12" />
         </FrameLayout>
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="12dp" android:paddingTop="10dp" android:paddingBottom="13dp">
