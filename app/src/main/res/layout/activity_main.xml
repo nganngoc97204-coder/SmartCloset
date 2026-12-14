@@ -49,6 +49,7 @@
         <!-- Ẩn hình ảnh thời trang -->
         <ImageView
             android:id="@+id/imgLoginHero"
+        android:contentDescription="@null"
             android:layout_width="0dp"
             android:layout_height="0dp"
             android:visibility="gone"

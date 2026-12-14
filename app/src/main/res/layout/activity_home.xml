@@ -29,7 +29,7 @@
                 android:letterSpacing="0.18"
                 android:text="TỦ ĐỒ THÔNG MINH  /  PHONG CÁCH CỦA BẠN"
                 android:textColor="@color/champagne"
-                android:textSize="10sp" />
+                android:textSize="11sp" />
 
             <TextView
                 android:id="@+id/tvGreeting"
@@ -83,7 +83,7 @@
                             android:letterSpacing="0.14"
                             android:text="ĐIỂM NHẤN  /  01"
                             android:textColor="@color/champagne"
-                            android:textSize="10sp" />
+                            android:textSize="11sp" />
                         <TextView
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -149,7 +149,7 @@
                     app:strokeWidth="0.7dp">
                     <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
                         <TextView android:id="@+id/tvClosetCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/text_dark" android:textSize="23sp" android:fontFamily="serif" />
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MÓN ĐỒ" android:textColor="@color/text_muted" android:textSize="9sp" android:letterSpacing="0.12" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MÓN ĐỒ" android:textColor="@color/text_muted" android:textSize="11sp" android:letterSpacing="0.12" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
                 <com.google.android.material.card.MaterialCardView
@@ -163,7 +163,7 @@
                     app:strokeWidth="0.7dp">
                     <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:orientation="vertical">
                         <TextView android:id="@+id/tvOutfitCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="@color/text_dark" android:textSize="23sp" android:fontFamily="serif" />
-                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BỘ PHỐI ĐÃ LƯU" android:textColor="@color/text_muted" android:textSize="9sp" android:letterSpacing="0.12" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BỘ PHỐI ĐÃ LƯU" android:textColor="@color/text_muted" android:textSize="11sp" android:letterSpacing="0.12" />
                     </LinearLayout>
                 </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
@@ -194,7 +194,7 @@
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:fontFamily="serif" android:text="Cảm hứng phối đồ" android:textColor="@color/text_dark" android:textSize="21sp" />
             <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" app:cardBackgroundColor="@color/surface_warm" app:cardCornerRadius="20dp" app:cardElevation="0dp">
                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
-                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GÓC PHONG CÁCH" android:textColor="@color/champagne" android:textSize="10sp" android:letterSpacing="0.15" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="GÓC PHONG CÁCH" android:textColor="@color/champagne" android:textSize="11sp" android:letterSpacing="0.15" />
                     <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Tìm cảm hứng phối đồ phù hợp với tủ quần áo và phong cách riêng của bạn." android:textColor="@color/text_dark" android:textSize="14sp" />
                     <com.google.android.material.button.MaterialButton android:id="@+id/tvSeeAllSuggestions" android:layout_width="wrap_content" android:layout_height="44dp" android:layout_marginTop="8dp" android:text="Mở Trợ lý phong cách  →" android:textColor="@color/text_dark" app:backgroundTint="@color/blush_light" app:cornerRadius="14dp" />
                 </LinearLayout>
