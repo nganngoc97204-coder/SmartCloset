@@ -79,6 +79,7 @@ class AddEditItemActivity : AppCompatActivity() {
                 style = parts.getOrElse(1) { parts[0] },
                 imageUri = selectedImageUri,
                 isInLaundry = old?.isInLaundry ?: false,
+		laundryStage = old?.laundryStage ?: 0,
                 isFavorite = old?.isFavorite ?: false,
                 createdAt = old?.createdAt ?: System.currentTimeMillis()
             )
