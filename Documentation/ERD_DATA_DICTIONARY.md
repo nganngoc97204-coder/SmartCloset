@@ -17,3 +17,22 @@
 
 ## Quy ước
 Các tên bảng và cột tiếng Việt không dấu trong sơ đồ và hai tệp SQL là tên trình bày của mô hình quan hệ. Ứng dụng Android hiện vẫn dùng tên bảng/cột nội bộ tiếng Anh trong Room để giữ tương thích với mã nguồn Kotlin; cấu trúc và quan hệ dữ liệu tương ứng nhau.
+
+## Rang buoc trang thai giat
+
+Bang MON_DO duoc bo sung thuoc tinh TrangThaiGiat.
+
+| Thuoc tinh | SQL Server | SQLite |
+|---|---|---|
+| DangGiat | BIT | INTEGER |
+| TrangThaiGiat | INT | INTEGER |
+
+TrangThaiGiat nhan gia tri tu 0 den 3.
+
+- TrangThaiGiat = 0: DangGiat = 0.
+- TrangThaiGiat tu 1 den 3: DangGiat = 1.
+- Gia tri ngoai pham vi hoac khong nhat quan bi tu choi.
+
+Thuoc tinh tuong ung trong ma nguon Kotlin:
+- DangGiat: isInLaundry.
+- TrangThaiGiat: laundryStage.

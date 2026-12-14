@@ -23,8 +23,15 @@ CREATE TABLE dbo.MonDo (
     PhongCach NVARCHAR(80) NOT NULL,
     DuongDanAnh NVARCHAR(2048) NULL,
     DangGiat BIT NOT NULL DEFAULT(0),
+TrangThaiGiat INT NOT NULL DEFAULT(0)
+    CHECK (TrangThaiGiat BETWEEN 0 AND 3),
     YeuThich BIT NOT NULL DEFAULT(0),
     ThoiGianTao BIGINT NOT NULL,
+	CONSTRAINT CK_MonDo_TrangThaiGiat CHECK (
+    (DangGiat = 0 AND TrangThaiGiat = 0)
+    OR
+    (DangGiat = 1 AND TrangThaiGiat BETWEEN 1 AND 3)
+),
     CONSTRAINT FK_MonDo_NguoiDung FOREIGN KEY (EmailChuSoHuu) REFERENCES dbo.NguoiDung(Email) ON DELETE CASCADE
 );
 CREATE TABLE dbo.BoPhoi (
@@ -49,7 +56,7 @@ CREATE TABLE dbo.LichMac (
     MaBoPhoi INT NOT NULL,
     NgayDuKien CHAR(10) NOT NULL,
     GhiChu NVARCHAR(500) NOT NULL DEFAULT(N''),
-    CONSTRAINT FK_LichMac_NguoiDung FOREIGN KEY (EmailChuSoHuu) REFERENCES dbo.NguoiDung(Email) ON DELETE CASCADE,
+    CONSTRAINT FK_LichMac_NguoiDung FOREIGN KEY (EmailChuSoHuu) REFERENCES dbo.NguoiDung(Email) ON DELETE NO ACTION,
     CONSTRAINT FK_LichMac_BoPhoi FOREIGN KEY (MaBoPhoi) REFERENCES dbo.BoPhoi(MaBoPhoi) ON DELETE CASCADE
 );
 CREATE TABLE dbo.LichSuMac (
@@ -58,7 +65,7 @@ CREATE TABLE dbo.LichSuMac (
     MaBoPhoi INT NOT NULL,
     ThoiGianMac BIGINT NOT NULL,
     GhiChu NVARCHAR(500) NOT NULL DEFAULT(N''),
-    CONSTRAINT FK_LichSu_NguoiDung FOREIGN KEY (EmailChuSoHuu) REFERENCES dbo.NguoiDung(Email) ON DELETE CASCADE,
+    CONSTRAINT FK_LichSu_NguoiDung FOREIGN KEY (EmailChuSoHuu) REFERENCES dbo.NguoiDung(Email) ON DELETE NO ACTION,
     CONSTRAINT FK_LichSu_BoPhoi FOREIGN KEY (MaBoPhoi) REFERENCES dbo.BoPhoi(MaBoPhoi) ON DELETE CASCADE
 );
 CREATE INDEX IX_MonDo_Email_DanhMuc ON dbo.MonDo(EmailChuSoHuu,DanhMuc);
