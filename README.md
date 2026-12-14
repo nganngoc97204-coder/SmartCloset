@@ -75,7 +75,7 @@ Nhóm sử dụng Git và GitHub để quản lý mã nguồn, phân chia nhiệ
 | Gradle | Quản lý quá trình biên dịch và đóng gói |
 | Open-Meteo API | Cung cấp thông tin thời tiết trực tuyến |
 | SQL Server | Minh họa thiết kế và truy vấn cơ sở dữ liệu |
-| StarUML | Công cụ mô hình hóa hệ thống |
+| Draw.io (diagrams.net) | Công cụ mô hình hóa hệ thống |
 | Git | Quản lý phiên bản mã nguồn |
 | GitHub | Quản lý dự án và cộng tác nhóm |
 
@@ -139,18 +139,20 @@ SmartCloset/
 
 Sơ đồ mô tả các chức năng và sự tương tác giữa người dùng với hệ thống.
 
-![Use Case](StarUML/SmartCloset_UseCase.png)
+![Use Case - Tai khoan va tu do](DrawIO/SmartCloset_UseCase_TaiKhoan_TuDo.png)
+
+![Use Case - Phoi do va du lich](DrawIO/SmartCloset_UseCase_PhoiDo_DuLich.png)
 
 Tài liệu liên quan:
 
-- [File Use Case StarUML](StarUML/SmartCloset_UseCase.mdj)
+- [File Use Case Draw.io](DrawIO/SmartCloset_V5_Diagrams.drawio)
 - [Đặc tả ca sử dụng](Documentation/USE_CASE_SPEC.md)
 
 ### 8.2. Sơ đồ ERD
 
 Sơ đồ thực thể – liên kết mô tả cấu trúc dữ liệu và các mối quan hệ trong hệ thống.
 
-![ERD](StarUML/SmartCloset_ERD.png)
+![ERD](DrawIO/SmartCloset_ERD.png)
 
 Các nhóm dữ liệu nghiệp vụ chính:
 
@@ -163,7 +165,7 @@ Các nhóm dữ liệu nghiệp vụ chính:
 
 Tài liệu liên quan:
 
-- [File ERD StarUML](StarUML/SmartCloset_ERD.mdj)
+- [File ERD Draw.io](DrawIO/SmartCloset_V5_Diagrams.drawio)
 - [Từ điển dữ liệu](Documentation/ERD_DATA_DICTIONARY.md)
 
 ### 8.3. Tập lệnh SQL
@@ -181,8 +183,8 @@ Lưu ý: Ứng dụng Android sử dụng Room Database và SQLite để lưu tr
 ### 9.1. Yêu cầu môi trường
 
 - Android Studio.
-- Android SDK tương thích với cấu hình dự án.
-- JDK tương thích với Gradle của dự án.
+- Android SDK 37 (compileSdk và targetSdk); thiết bị Android API 24 trở lên.
+- Gradle Wrapper 9.6.0; Android Gradle Plugin 9.3.0; cấu hình Gradle daemon yêu cầu Java 25. Java source/target compatibility 11. Room 2.8.4, KSP 2.3.4.
 - Thiết bị Android hoặc Android Emulator.
 - Kết nối Internet khi tải thư viện lần đầu hoặc sử dụng chức năng thời tiết.
 
@@ -190,6 +192,7 @@ Lưu ý: Ứng dụng Android sử dụng Room Database và SQLite để lưu tr
 
 ```bash
 git clone https://github.com/nganngoc97204-coder/SmartCloset.git
+cd SmartCloset
 ```
 
 ### 9.3. Mở dự án
@@ -222,6 +225,8 @@ File APK được tạo tại:
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
+Để tạo AAB debug, chạy `.\gradlew.bat bundleDebug`; đầu ra `app/build/outputs/bundle/debug/app-debug.aab`. APK debug dùng cài thử; AAB debug không phải bản phát hành Play Store.
+
 ### 9.5. Tài khoản trải nghiệm
 
 Người dùng có thể đăng ký tài khoản mới trực tiếp trên ứng dụng để trải nghiệm các chức năng.
@@ -230,7 +235,7 @@ Người dùng có thể đăng ký tài khoản mới trực tiếp trên ứng
 
 ### 10.1. Trang chủ
 
-![Trang chủ](Documentation/Testing/Integration/Screenshots/khởi%20động%20lại%20-%20trang%20chủ.png)
+![Trang chủ](Documentation/Testing/Integration/Screenshots/kh%E1%BB%9Fi%20%C4%91%E1%BB%99ng%20l%E1%BA%A1i%20-%20trang%20ch%E1%BB%A7.png)
 
 ### 10.2. Trợ lý phong cách
 
@@ -238,15 +243,15 @@ Người dùng có thể đăng ký tài khoản mới trực tiếp trên ứng
 
 ### 10.3. Phối đồ du lịch và hành lý
 
-![Kế hoạch du lịch](Documentation/Testing/Integration/Screenshots/kế%20hoạch%20và%20hành%20lý%20.png)
+![Kế hoạch du lịch](Documentation/Testing/Integration/Screenshots/k%E1%BA%BF%20ho%E1%BA%A1ch%20v%C3%A0%20h%C3%A0nh%20l%C3%BD%20.png)
 
 ### 10.4. Nhật ký mặc và thống kê
 
-![Thống kê](Documentation/Testing/Integration/Screenshots/lịch%20sử%20mặc%20lần%20hai.png)
+![Thống kê](Documentation/Testing/Integration/Screenshots/l%E1%BB%8Bch%20s%E1%BB%AD%20m%E1%BA%B7c%20l%E1%BA%A7n%20hai.png)
 
 ### 10.5. Xử lý khi mất kết nối mạng
 
-![Mất kết nối mạng](Documentation/Testing/Integration/Screenshots/Khi%20mất%20kết%20nối%20mạng.png)
+![Mất kết nối mạng](Documentation/Testing/Integration/Screenshots/Khi%20m%E1%BA%A5t%20k%E1%BA%BFt%20n%E1%BB%91i%20m%E1%BA%A1ng.png)
 
 [Xem toàn bộ ảnh minh chứng](Documentation/Testing/Integration/Screenshots/)
 
@@ -285,7 +290,7 @@ Tài liệu:
 
 - [Kịch bản kiểm thử](Documentation/TEST_CASES.md)
 - [Báo cáo kiểm thử tích hợp](Documentation/Testing/Integration/KetQuaKiemThuTichHop.md)
-- [16 ảnh minh chứng](Documentation/Testing/Integration/Screenshots/)
+- [22 ảnh minh chứng](Documentation/Testing/Integration/Screenshots/)
 
 ## 12. Quy trình làm việc nhóm
 
@@ -328,6 +333,8 @@ Nhóm thực hiện phân chia nhiệm vụ, quản lý thay đổi mã nguồn,
 - Chất lượng gợi ý bộ phối phụ thuộc vào số lượng và đặc điểm trang phục trong tủ đồ.
 - Khi không có kết nối mạng, chức năng thời tiết chuyển sang gợi ý trung tính.
 - Dữ liệu được lưu trữ cục bộ, chưa hỗ trợ đồng bộ đa thiết bị.
+- Đặt lại mật khẩu cục bộ không xác minh danh tính; chưa phù hợp triển khai thực tế.
+- Checklist hành lý lưu trong SharedPreferences theo tài khoản.
 
 ### 13.2. Hướng phát triển
 
@@ -350,7 +357,7 @@ Nhóm thực hiện phân chia nhiệm vụ, quản lý thay đổi mã nguồn,
 | 5 | [Kịch bản kiểm thử](Documentation/TEST_CASES.md) |
 | 6 | [Báo cáo kiểm thử tích hợp](Documentation/Testing/Integration/KetQuaKiemThuTichHop.md) |
 | 7 | [Ảnh minh chứng kiểm thử](Documentation/Testing/Integration/Screenshots/) |
-| 8 | [Thư mục sơ đồ hệ thống](StarUML/) |
+| 8 | [Draw.io - V5 Premium](DrawIO/) |
 | 9 | [Thư mục cơ sở dữ liệu](Database/) |
 | 10 | [README phiên bản trước](README_SMARTCLOSET_V3.md) |
 
@@ -367,3 +374,22 @@ Dự án hướng đến việc hỗ trợ người dùng quản lý trang phụ
 *Mặc đẹp, theo cách của bạn.*
 
 Dự án học phần Lập trình trên điện thoại di động – 2026.
+
+
+---
+
+## Bao cao do an V5 Premium
+
+| Tai lieu | Lien ket |
+|---|---|
+| Bao cao Word | DOCX (pending final review) |
+| Bao cao PDF | PDF (pending final review) |
+| So do thiet ke | [Draw.io](DrawIO/SmartCloset_V5_Diagrams.drawio) |
+| Dac ta Use Case | [Use Case](Documentation/USE_CASE_SPEC.md) |
+| Tu dien du lieu | [ERD](Documentation/ERD_DATA_DICTIONARY.md) |
+| Kich ban kiem thu | [Test Cases](Documentation/TEST_CASES.md) |
+| Huong dan SQL | [SQL Guide](Documentation/SQL_GUIDE.md) |
+
+## Huong dan cai dat chi tiet
+
+- [Huong dan cai dat](Documentation/HUONG_DAN_CAI_DAT.md)
